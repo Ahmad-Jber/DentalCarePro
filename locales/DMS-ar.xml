@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<localization>
+  <!-- <appName>دنتال كير برو</appName> -->
+
+  <common>
+    <dashboard>لوحة القيادة</dashboard>
+    <patients>المرضى</patients>
+    <appointments>المواعيد</appointments>
+    <back>رجوع</back>
+    <saving>جاري الحفظ...</saving>
+    <loading>جاري التحميل...</loading>
+    <viewAll>عرض الكل</viewAll>
+    <yes>نعم</yes>
+    <no>لا</no>
+    <noResultsFound>لا يوجد نتائج</noResultsFound>
+  </common>
+
+  <dashboard>
+    <title>لوحة القيادة</title>
+    <subtitle>نظرة عامة على عيادة الأسنان الخاصة بك</subtitle>
+    <addPatient>تسجيل مريض</addPatient>
+    <totalPatients>إجمالي المرضى</totalPatients>
+    <newThisWeek>الجدد هذا الأسبوع</newThisWeek>
+    <newThisMonth>الجدد هذا الشهر</newThisMonth>
+    <activeRecords>السجلات النشطة</activeRecords>
+    <monthlyRegistrations>التسجيلات الشهرية</monthlyRegistrations>
+    <genderSplit>توزيع الجنسين</genderSplit>
+    <patientsList>قائمة المرضى</patientsList>
+    <searchPlaceholder>ابحث عن المرضى...</searchPlaceholder>
+    <noPatientsFound>لم يتم العثور على مرضى. سجل مريضك الأول!</noPatientsFound>
+    <noDataYet>لا توجد بيانات بعد</noDataYet>
+  </dashboard>
+
+  <patientForm>
+    <createTitle>تسجيل مريض أسنان جديد</createTitle>
+    <editTitle>تعديل بيانات المريض</editTitle>
+    <subtitle>يرجى ملء كافة الحقول المطلوبة أدناه</subtitle>
+    <firstName>الاسم الأول</firstName>
+    <lastName>اسم العائلة</lastName>
+    <dateOfBirth>تاريخ الميلاد</dateOfBirth>
+    <gender>الجنس</gender>
+    <selectGender>اختر الجنس...</selectGender>
+    <male>ذكر</male>
+    <female>أنثى</female>
+    <phone>رقم الهاتف</phone>
+    <email>البريد الإلكتروني</email>
+    <address>العنوان</address>
+    <dentalHistory>التاريخ الطبي للأسنان</dentalHistory>
+    <notes>ملاحظات</notes>
+    <save>حفظ المريض</save>
+    <cancel>إلغاء</cancel>
+    <firstNameRequired>الاسم الأول مطلوب</firstNameRequired>
+    <lastNameRequired>اسم العائلة مطلوب</lastNameRequired>
+    <dateOfBirthRequired>تاريخ الميلاد مطلوب</dateOfBirthRequired>
+    <genderRequired>الجنس مطلوب</genderRequired>
+    <phoneRequired>رقم الهاتف مطلوب</phoneRequired>
+    <patientRegistered>تم تسجيل المريض بنجاح!</patientRegistered>
+    <patientUpdated>تم تحديث بيانات المريض بنجاح!</patientUpdated>
+    <errorOccurred>حدث خطأ ما. يرجى المحاولة مرة أخرى.</errorOccurred>
+  </patientForm>
+
+  <patientDetail>
+    <registeredOn>تاريخ التسجيل</registeredOn>
+    <personalInfo>المعلومات الشخصية</personalInfo>
+    <dentalHistory>التاريخ الطبي للأسنان</dentalHistory>
+    <noDentalHistory>لا يوجد تاريخ طبي مسجل للأسنان.</noDentalHistory>
+    <notes>ملاحظات</notes>
+    <noNotes>لا توجد ملاحظات مسجلة.</noNotes>
+    <patientNotFound>لم يتم العثور على المريض.</patientNotFound>
+    <backToPatients>العودة إلى قائمة المرضى</backToPatients>
+  </patientDetail>
+
+  <appointmentForm>
+    <createTitle>جدولة موعد جديد</createTitle>
+    <editTitle>تعديل الموعد</editTitle>
+    <subtitle>يرجى ملء كافة الحقول المطلوبة أدناه</subtitle>
+    <patient>المريض</patient>
+    <selectPatient>اختر مريضاً...</selectPatient>
+    <loadingPatients>جاري تحميل المرضى...</loadingPatients>
+    <title>عنوان الموعد</title>
+    <titlePlaceholder>مثال: فحص دوري، تنظيف الأسنان...</titlePlaceholder>
+    <date>التاريخ والوقت</date>
+    <duration>المدة (بالدقائق)</duration>
+    <status>الحالة</status>
+    <notes>ملاحظات</notes>
+    <notesPlaceholder>أي ملاحظات إضافية...</notesPlaceholder>
+    <save>حفظ الموعد</save>
+    <cancel>إلغاء</cancel>
+    <patientRequired>يرجى اختيار مريض</patientRequired>
+    <titleRequired>عنوان الموعد مطلوب</titleRequired>
+    <dateRequired>التاريخ والوقت مطلوبان</dateRequired>
+    <appointmentScheduled>تم جدولة الموعد بنجاح!</appointmentScheduled>
+    <appointmentUpdated>تم تحديث الموعد بنجاح!</appointmentUpdated>
+    <statusScheduled>مجدول</statusScheduled>
+    <statusCompleted>مكتمل</statusCompleted>
+    <statusCancelled>ملغى</statusCancelled>
+  </appointmentForm>
+
+  <appointments>
+    <title>المواعيد</title>
+    <subheading>إدارة مواعيد الأسنان</subheading>
+    <searchPlaceholder>ابحث حسب المريض، العنوان أو الحالة...</searchPlaceholder>
+    <noAppointmentsYet>لا توجد مواعيد مجدولة بعد.</noAppointmentsYet>
+    <scheduleFirst>جدولة الموعد الأول</scheduleFirst>
+    <deleteAppointmentTitle>حذف الموعد</deleteAppointmentTitle>
+    <appointmentDeleted>تم حذف الموعد بنجاح.</appointmentDeleted>
+    <deleteFailed>فشل في حذف الموعد.</deleteFailed>
+    <countLabel>موعد</countLabel>
+    <countPlural>مواعيد</countPlural>
+  </appointments>
+
+  <tableHeaders>
+    <name>الاسم</name>
+    <dob>تاريخ الميلاد</dob>
+    <gender>الجنس</gender>
+    <phone>الهاتف</phone>
+    <patient>المريض</patient>
+    <appointmentTitle>العنوان</appointmentTitle>
+    <date>التاريخ والوقت</date>
+    <duration>المدة</duration>
+    <status>الحالة</status>
+    <actions>إجراءات</actions>
+  </tableHeaders>
+
+  <actions>
+    <view>عرض</view>
+    <edit>تعديل</edit>
+    <delete>حذف</delete>
+    <confirmDelete>هل أنت متأكد أنك تريد حذف هذا السجل؟</confirmDelete>
+    <deletePatientTitle>حذف المريض</deletePatientTitle>
+    <patientDeleted>تم حذف المريض بنجاح.</patientDeleted>
+    <deletePatientFailed>فشل في حذف المريض.</deletePatientFailed>
+  </actions>
+
+  <dentalHistoryTable>
+    <addHistoryTitle>إضافة سجل طبي للأسنان</addHistoryTitle>
+    <addEntry>إضافة سجل</addEntry>
+    <forPatient>للمريض</forPatient>
+    <visitDate>تاريخ الزيارة</visitDate>
+    <entryTitle>عنوان السجل</entryTitle>
+    <description>الوصف / النتائج</description>
+    <treatment>العلاج المُنفَّذ</treatment>
+    <titlePlaceholder>مثال: فحص دوري، خلع، حشو...</titlePlaceholder>
+    <descriptionPlaceholder>الملاحظات، التشخيص، النتائج...</descriptionPlaceholder>
+    <treatmentPlaceholder>الإجراءات المنفذة، الأدوية الموصوفة...</treatmentPlaceholder>
+    <save>حفظ السجل الطبي</save>
+    <visitDateRequired>تاريخ الزيارة مطلوب</visitDateRequired>
+    <titleRequired>العنوان مطلوب</titleRequired>
+    <historySaved>تم حفظ السجل الطبي بنجاح!</historySaved>
+    <historyDeleted>تم حذف السجل الطبي بنجاح.</historyDeleted>
+    <deleteFailed>فشل في حذف السجل الطبي.</deleteFailed>
+    <deleteHistoryTitle>حذف السجل الطبي</deleteHistoryTitle>
+  </dentalHistoryTable>
+</localization>
+

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<localization>
+  <appName>DentalCare Pro</appName>
+
+  <common>
+    <dashboard>Dashboard</dashboard>
+    <patients>Patients</patients>
+    <appointments>Appointments</appointments>
+    <back>Back</back>
+    <saving>Saving...</saving>
+    <loading>Loading...</loading>
+    <viewAll>View All</viewAll>
+    <yes>Yes</yes>
+    <no>No</no>
+    <noResultsFound>No results found</noResultsFound>
+  </common>
+
+  <dashboard>
+    <title>Dashboard</title>
+    <subtitle>Overview of your dental clinic</subtitle>
+    <addPatient>Register Patient</addPatient>
+    <totalPatients>Total Patients</totalPatients>
+    <newThisWeek>New This Week</newThisWeek>
+    <newThisMonth>New This Month</newThisMonth>
+    <activeRecords>Active Records</activeRecords>
+    <monthlyRegistrations>Monthly Registrations</monthlyRegistrations>
+    <genderSplit>Gender Split</genderSplit>
+    <patientsList>Patients List</patientsList>
+    <searchPlaceholder>Search patients...</searchPlaceholder>
+    <noPatientsFound>No patients found. Register your first patient!</noPatientsFound>
+    <noDataYet>No data yet</noDataYet>
+  </dashboard>
+
+  <patientForm>
+    <createTitle>Register New Dental Patient</createTitle>
+    <editTitle>Edit Patient Details</editTitle>
+    <subtitle>Fill in all the required fields below</subtitle>
+    <firstName>First Name</firstName>
+    <lastName>Last Name</lastName>
+    <dateOfBirth>Date of Birth</dateOfBirth>
+    <gender>Gender</gender>
+    <selectGender>Select gender...</selectGender>
+    <male>Male</male>
+    <female>Female</female>
+    <phone>Phone Number</phone>
+    <email>Email Address</email>
+    <address>Address</address>
+    <dentalHistory>Dental History</dentalHistory>
+    <notes>Notes</notes>
+    <save>Save Patient</save>
+    <cancel>Cancel</cancel>
+    <firstNameRequired>First name is required</firstNameRequired>
+    <lastNameRequired>Last name is required</lastNameRequired>
+    <dateOfBirthRequired>Date of birth is required</dateOfBirthRequired>
+    <genderRequired>Gender is required</genderRequired>
+    <phoneRequired>Phone number is required</phoneRequired>
+    <patientRegistered>Patient registered successfully!</patientRegistered>
+    <patientUpdated>Patient updated successfully!</patientUpdated>
+    <errorOccurred>Something went wrong. Please try again.</errorOccurred>
+  </patientForm>
+
+  <patientDetail>
+    <registeredOn>Registered</registeredOn>
+    <personalInfo>Personal Information</personalInfo>
+    <dentalHistory>Dental History</dentalHistory>
+    <noDentalHistory>No dental history recorded.</noDentalHistory>
+    <notes>Notes</notes>
+    <noNotes>No notes recorded.</noNotes>
+    <patientNotFound>Patient not found.</patientNotFound>
+    <backToPatients>Back to Patients</backToPatients>
+  </patientDetail>
+
+  <appointmentForm>
+    <createTitle>Schedule New Appointment</createTitle>
+    <editTitle>Edit Appointment</editTitle>
+    <subtitle>Fill in all the required fields below</subtitle>
+    <patient>Patient</patient>
+    <selectPatient>Select a patient...</selectPatient>
+    <loadingPatients>Loading patients...</loadingPatients>
+    <title>Appointment Title</title>
+    <titlePlaceholder>e.g. Routine Checkup, Teeth Cleaning...</titlePlaceholder>
+    <date>Date &amp; Time</date>
+    <duration>Duration (minutes)</duration>
+    <status>Status</status>
+    <notes>Notes</notes>
+    <notesPlaceholder>Any additional notes...</notesPlaceholder>
+    <save>Save Appointment</save>
+    <cancel>Cancel</cancel>
+    <patientRequired>Please select a patient</patientRequired>
+    <titleRequired>Appointment title is required</titleRequired>
+    <dateRequired>Date and time is required</dateRequired>
+    <appointmentScheduled>Appointment scheduled successfully!</appointmentScheduled>
+    <appointmentUpdated>Appointment updated successfully!</appointmentUpdated>
+    <statusScheduled>Scheduled</statusScheduled>
+    <statusCompleted>Completed</statusCompleted>
+    <statusCancelled>Cancelled</statusCancelled>
+  </appointmentForm>
+
+  <appointments>
+    <title>Appointments</title>
+    <subheading>Manage dental appointments</subheading>
+    <searchPlaceholder>Search by patient, title or status...</searchPlaceholder>
+    <noAppointmentsYet>No appointments scheduled yet.</noAppointmentsYet>
+    <scheduleFirst>Schedule First Appointment</scheduleFirst>
+    <deleteAppointmentTitle>Delete Appointment</deleteAppointmentTitle>
+    <appointmentDeleted>Appointment deleted successfully.</appointmentDeleted>
+    <deleteFailed>Failed to delete appointment.</deleteFailed>
+    <countLabel>appointment</countLabel>
+    <countPlural>appointments</countPlural>
+  </appointments>
+
+  <tableHeaders>
+    <name>Name</name>
+    <dob>DOB</dob>
+    <gender>Gender</gender>
+    <phone>Phone</phone>
+    <patient>Patient</patient>
+    <appointmentTitle>Title</appointmentTitle>
+    <date>Date &amp; Time</date>
+    <duration>Duration</duration>
+    <status>Status</status>
+    <actions>Actions</actions>
+  </tableHeaders>
+
+  <actions>
+    <view>View</view>
+    <edit>Edit</edit>
+    <delete>Delete</delete>
+    <confirmDelete>Are you sure you want to delete this record?</confirmDelete>
+    <deletePatientTitle>Delete Patient</deletePatientTitle>
+    <patientDeleted>Patient deleted successfully.</patientDeleted>
+    <deletePatientFailed>Failed to delete patient.</deletePatientFailed>
+  </actions>
+
+  <dentalHistoryTable>
+    <addHistoryTitle>Add Dental History Entry</addHistoryTitle>
+    <addEntry>Add History</addEntry>
+    <forPatient>For patient</forPatient>
+    <visitDate>Visit Date</visitDate>
+    <entryTitle>Title</entryTitle>
+    <description>Description / Findings</description>
+    <treatment>Treatment Performed</treatment>
+    <titlePlaceholder>e.g. Routine Checkup, Extraction, Filling...</titlePlaceholder>
+    <descriptionPlaceholder>Observations, diagnosis, findings...</descriptionPlaceholder>
+    <treatmentPlaceholder>Procedures performed, medications prescribed...</treatmentPlaceholder>
+    <save>Save History Entry</save>
+    <visitDateRequired>Visit date is required</visitDateRequired>
+    <titleRequired>Title is required</titleRequired>
+    <historySaved>History entry saved successfully!</historySaved>
+    <historyDeleted>History entry deleted successfully.</historyDeleted>
+    <deleteFailed>Failed to delete history entry.</deleteFailed>
+    <deleteHistoryTitle>Delete History Entry</deleteHistoryTitle>
+  </dentalHistoryTable>
+</localization>
+

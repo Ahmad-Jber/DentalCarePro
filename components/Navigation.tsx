@@ -20,6 +20,8 @@ export default function Navigation() {
     links.push({ href: '/appointments', label: t?.common?.appointments || 'Appointments' });
   }
 
+  links.push({ href: '/marketing', label: t?.common?.marketingPage || 'Marketing' });
+
   return (
     <nav className="nav-links">
       {links.map(link => (
